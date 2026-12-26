@@ -4,16 +4,16 @@
 // the events, marks, fills and account state the harness sends.
 
 const MIN_LEG = 12_000_000n; // just above the 0.01 SOL round-trip leg
-const OPEN_TICKET = 320_000_000n; // 0.32 SOL opening buy, reserve cap may cut it
-const ADD_TICKET = 320_000_000n; // single add-on of the same size
-const CROSS = 2.9; // enter on a fresh cross of 2.9x creation price
-const ADD_CROSS = 4.8; // add on a fresh cross of 4.8x while green
-const NEED_BUYERS = 5; // distinct buyers before trusting the move
-const CHASE_LIMIT = 4.2; // a vertical jump past this is chasing, skip
-const MAX_AGE = 320; // slots after creation for a main entry
-const TP = 0.26;
-const SL = -0.085;
-const TIME_STOP = 140;
+const OPEN_TICKET = 150_000_000n; // 0.15 SOL opening buy, reserve cap may cut it
+const ADD_TICKET = 150_000_000n; // single add-on of the same size
+const CROSS = 4.5; // enter on a fresh cross of 4.5x creation price
+const ADD_CROSS = 7.0; // add on a fresh cross of 7x while green
+const NEED_BUYERS = 8; // distinct buyers before trusting the move
+const CHASE_LIMIT = 6.5; // a vertical jump past this is chasing, skip
+const MAX_AGE = 400; // slots after creation for a main entry
+const TP = 0.35;
+const SL = -0.07;
+const TIME_STOP = 150;
 const STALE = 55;
 const WINDOW = 54_000;
 const GOAL = 20;
